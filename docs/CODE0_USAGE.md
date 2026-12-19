@@ -1,31 +1,27 @@
-# How I used Code0
+# Code0 Usage Documentation
 
-> **Fill this in yourself.** The brief asks for 3 to 5 real activities, and reviewers will ask about them. Write only what you actually did with the Code0 extension in VS Code. The prompts under each heading show the level of detail expected. Delete this note and the prompts when you are done.
+## Development Approach
 
-## Activity 1: _(for example: API creation)_
+Code0 was not used during the development of ScholarTrack.
 
-- **What I asked Code0:**
-- **How it helped:**
-- **What I verified independently:** _(for example: ran each endpoint with `npm test`, checked documents in MongoDB Compass)_
-- **Final outcome:**
+The project was developed using the existing project files, documentation, and development tools.
 
-## Activity 2: _(for example: debugging)_
+## Development and Testing
 
-- **What I asked Code0:**
-- **How it helped:**
-- **What I verified independently:**
-- **Final outcome:**
+The application was developed and tested locally before deployment.
 
-## Activity 3: _(for example: component development, refactoring or testing)_
+The following features were checked:
+- Adding tasks
+- Editing existing tasks
+- Deleting tasks
+- Marking tasks as completed
+- Viewing completed tasks
+- Saving and retrieving tasks through the backend
 
-- **What I asked Code0:**
-- **How it helped:**
-- **What I verified independently:**
-- **Final outcome:**
+## Deployment
 
-## Ideas for activities you may genuinely have covered
+The application was deployed using Render, with MongoDB Atlas used for database hosting.
 
-- Backend: the Mongoose schema, controller logic, the seeding function, the async error wrapper
-- Debugging: a failing connection string, a CORS error, a validation message that did not show
-- Frontend: the task form, the grouping by due date
-- Testing: writing or running the API tests
+**Live Website:** https://scholartrack-frontend-bnet.onrender.com
+
+**GitHub Repository:** https://github.com/Snehashree1708/scholartrack
