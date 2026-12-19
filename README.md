@@ -2,6 +2,12 @@
 
 A student task and deadline tracker built with the MERN stack. Students add coursework with a due date and priority, see what is overdue or due soon, and tick tasks off as they finish them.
 
+## Live Demo
+
+- **Live Website:** https://scholartrack-frontend-bnet.onrender.com
+- **Backend:** https://scholartrack-backend-bbua.onrender.com
+- **GitHub Repository:** https://github.com/Snehashree1708/scholartrack
+
 ## Problem it solves
 
 Deadlines from several courses end up scattered across emails, notes and memory. ScholarTrack puts them in one list, sorted by urgency, so a student can see at a glance what needs attention today.
