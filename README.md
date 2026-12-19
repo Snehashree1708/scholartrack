@@ -121,8 +121,17 @@ The tests cover creating, listing, updating, toggling and deleting tasks, valida
 
 ## Screenshots
 
-_Add screenshots or a short screen recording here: task list, add-task form, validation error, completed view._
+### Dashboard
+![ScholarTrack Dashboard](screenshots/dashboard.png)
 
-## AI development tool: Code0
+### Completed Tasks
+![Completed Tasks](screenshots/completed-tasks.png)
 
-See [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md) for the development activities where Code0 was used, what was verified independently and the outcome.
+### Add Task
+![Add Task Form](screenshots/add-task.png)
+
+## AI Development Tool: Code0
+
+Code0 was not used during the development of ScholarTrack.
+
+For details about the development approach, testing and deployment, see [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md).
